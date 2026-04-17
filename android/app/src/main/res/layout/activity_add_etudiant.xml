@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:text="Nom :"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <EditText android:id="@+id/nom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPersonName" />
+
+    <TextView android:text="Prénom :"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <EditText android:id="@+id/prenom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPersonName" />
+
+    <TextView android:text="Ville :"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <Spinner android:id="@+id/ville"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/villes" />
+
+    <TextView android:text="Sexe :"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <RadioGroup android:id="@+id/radioSexe"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+        <RadioButton android:id="@+id/m" android:text="Homme" />
+        <RadioButton android:id="@+id/f" android:text="Femme" />
+    </RadioGroup>
+
+    <Button android:id="@+id/add"
+        android:text="Ajouter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Button android:id="@+id/btnToList"
+        android:text="Voir la liste"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        style="?android:attr/buttonBarButtonStyle" />
+</LinearLayout>

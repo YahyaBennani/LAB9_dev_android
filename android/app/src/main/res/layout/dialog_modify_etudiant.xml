@@ -1,0 +1,25 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:text="Nom :" style="@style/text" />
+    <EditText android:id="@+id/editNom" style="@style/input" />
+
+    <TextView android:text="Prénom :" style="@style/text" />
+    <EditText android:id="@+id/editPrenom" style="@style/input" />
+
+    <TextView android:text="Ville :" style="@style/text" />
+    <Spinner android:id="@+id/editVille" android:entries="@array/villes" style="@style/input" />
+
+    <TextView android:text="Sexe :" style="@style/text" />
+    <RadioGroup android:id="@+id/radioSexeModif" android:orientation="horizontal">
+        <RadioButton android:id="@+id/mModif" android:text="Homme" />
+        <RadioButton android:id="@+id/fModif" android:text="Femme" />
+    </RadioGroup>
+
+    <Button android:id="@+id/btnSave" android:text="Enregistrer"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" />
+</LinearLayout>
